@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Spotify Clone</title>
+
+    <!-- CSS -->
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <!-- ===================== SIDEBAR ===================== -->
+
+    <aside class="sidebar">
+
+        <div class="logo">
+
+            <i class="fa-brands fa-spotify"></i>
+
+            <h2>Spotify</h2>
+
+        </div>
+
+        <ul class="menu">
+
+            <li class="active">
+
+                <i class="fa-solid fa-house"></i>
+
+                <span>Home</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <span>Search</span>
+
+            </li>
+
+            <li>
+
+                <i class="fa-solid fa-book"></i>
+
+                <span>Your Library</span>
+
+            </li>
+
+        </ul>
+
+        <div class="playlist-box">
+
+            <button>
+
+                <i class="fa-solid fa-plus"></i>
+
+                Create Playlist
+
+            </button>
+
+            <button>
+
+                <i class="fa-solid fa-heart"></i>
+
+                Liked Songs
+
+            </button>
+
+        </div>
+
+    </aside>
+
+    <!-- ===================== MAIN ===================== -->
+
+    <main class="main">
+
+        <!-- HEADER -->
+
+        <header class="header">
+
+            <div class="search">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search Songs...">
+
+            </div>
+
+            <div class="profile">
+
+                <img src="images/profile.jpg"
+                    alt="Profile">
+
+            </div>
+
+        </header>
+
+        <!-- BANNER -->
+
+        <section class="banner">
+
+            <div class="banner-content">
+
+                <h1>Welcome Back 👋</h1>
+
+                <p>Enjoy Unlimited Music</p>
+
+            </div>
+
+        </section>
+
+        <!-- POPULAR SONGS -->
+
+        <section class="songs">
+
+            <div class="section-title">
+
+                <h2>Popular Songs</h2>
+
+            </div>
+
+            <div class="song-list">
+                                <!-- Song 1 -->
+
+                <div class="song-card" data-index="0">
+
+                    <div class="song-image">
+
+                        <img src="images/cover1.jpg" alt="Perfect">
+
+                        <button class="card-play">
+
+                            <i class="fa-solid fa-play"></i>
+
+                        </button>
+
+                    </div>
+
+                    <h3>Perfect</h3>
+
+                    <p>Ed Sheeran</p>
+
+                </div>
+
+                <!-- Song 2 -->
+
+                <div class="song-card" data-index="1">
+
+                    <div class="song-image">
+
+                        <img src="images/cover2.jpg" alt="Believer">
+
+                        <button class="card-play">
+
+                            <i class="fa-solid fa-play"></i>
+
+                        </button>
+
+                    </div>
+
+                    <h3>Believer</h3>
+
+                    <p>Imagine Dragons</p>
+
+                </div>
+
+                <!-- Song 3 -->
+
+                <div class="song-card" data-index="2">
+
+                    <div class="song-image">
+
+                        <img src="images/cover3.jpg" alt="Faded">
+
+                        <button class="card-play">
+
+                            <i class="fa-solid fa-play"></i>
+
+                        </button>
+
+                    </div>
+
+                    <h3>Faded</h3>
+
+                    <p>Alan Walker</p>
+
+                </div>
+
+                <!-- Song 4 -->
+
+                <div class="song-card" data-index="3">
+
+                    <div class="song-image">
+
+                        <img src="images/cover4.jpg" alt="Shape Of You">
+
+                        <button class="card-play">
+
+                            <i class="fa-solid fa-play"></i>
+
+                        </button>
+
+                    </div>
+
+                    <h3>Shape Of You</h3>
+
+                    <p>Ed Sheeran</p>
+
+                </div>
+
+                <!-- Song 5 -->
+
+                <div class="song-card" data-index="4">
+
+                    <div class="song-image">
+
+                        <img src="images/cover5.jpg" alt="Closer">
+
+                        <button class="card-play">
+
+                            <i class="fa-solid fa-play"></i>
+
+                        </button>
+
+                    </div>
+
+                    <h3>Closer</h3>
+
+                    <p>The Chainsmokers</p>
+
+                </div>
+
+                <!-- Song 6 -->
+
+                <div class="song-card" data-index="5">
+
+                    <div class="song-image">
+
+                        <img src="images/cover6.jpg" alt="Let Me Love You">
+
+                        <button class="card-play">
+
+                            <i class="fa-solid fa-play"></i>
+
+                        </button>
+
+                    </div>
+
+                    <h3>Let Me Love You</h3>
+
+                    <p>DJ Snake ft. Justin Bieber</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- POPULAR ALBUMS -->
+
+        <section class="albums">
+
+            <div class="section-title">
+
+                <h2>Popular Albums</h2>
+
+            </div>
+
+            <div class="album-list">
+                                <!-- Album 1 -->
+                <div class="album-card">
+                    <img src="images/cover1.jpg" alt="Album 1">
+                    <h3>Divide</h3>
+                    <p>Ed Sheeran</p>
+                </div>
+
+                <!-- Album 2 -->
+                <div class="album-card">
+                    <img src="images/cover2.jpg" alt="Album 2">
+                    <h3>Evolve</h3>
+                    <p>Imagine Dragons</p>
+                </div>
+
+                <!-- Album 3 -->
+                <div class="album-card">
+                    <img src="images/cover3.jpg" alt="Album 3">
+                    <h3>Different World</h3>
+                    <p>Alan Walker</p>
+                </div>
+
+                <!-- Album 4 -->
+                <div class="album-card">
+                    <img src="images/cover4.jpg" alt="Album 4">
+                    <h3>Equals</h3>
+                    <p>Ed Sheeran</p>
+                </div>
+
+                <!-- Album 5 -->
+                <div class="album-card">
+                    <img src="images/cover5.jpg" alt="Album 5">
+                    <h3>Memories</h3>
+                    <p>The Chainsmokers</p>
+                </div>
+
+                <!-- Album 6 -->
+                <div class="album-card">
+                    <img src="images/cover6.jpg" alt="Album 6">
+                    <h3>Encore</h3>
+                    <p>DJ Snake</p>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= RECENTLY PLAYED ================= -->
+
+        <section class="recent">
+
+            <div class="section-title">
+                <h2>Recently Played</h2>
+            </div>
+
+            <div class="recent-list">
+
+                <div class="recent-item">
+                    <img src="images/cover1.jpg" alt="">
+                    <span>Perfect</span>
+                </div>
+
+                <div class="recent-item">
+                    <img src="images/cover2.jpg" alt="">
+                    <span>Believer</span>
+                </div>
+
+                <div class="recent-item">
+                    <img src="images/cover3.jpg" alt="">
+                    <span>Faded</span>
+                </div>
+
+                <div class="recent-item">
+                    <img src="images/cover4.jpg" alt="">
+                    <span>Shape Of You</span>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= MUSIC PLAYER ================= -->
+
+    <footer class="player">
+
+        <!-- Left -->
+
+        <div class="player-left">
+
+            <img id="cover"
+                src="images/cover1.jpg"
+                alt="Cover">
+
+            <div>
+
+                <h4 id="title">Perfect</h4>
+
+                <p id="artist">Ed Sheeran</p>
+
+            </div>
+
+        </div>
+
+        <!-- Center -->
+
+        <div class="player-center">
+
+            <div class="controls">
+
+                <button id="prev">
+                    <i class="fa-solid fa-backward-step"></i>
+                </button>
+
+                <button id="play">
+                    <i class="fa-solid fa-play"></i>
+                </button>
+
+                <button id="next">
+                    <i class="fa-solid fa-forward-step"></i>
+                </button>
+
+            </div>
+
+            <div class="progress-area">
+
+                <span id="currentTime">0:00</span>
+
+                <input
+                    type="range"
+                    id="progress"
+                    min="0"
+                    max="100"
+                    value="0">
+
+                <span id="duration">0:00</span>
+
+            </div>
+
+        </div>
+
+        <!-- Right -->
+
+        <div class="player-right">
+
+            <i class="fa-solid fa-volume-high"></i>
+
+            <input
+                type="range"
+                id="volume"
+                min="0"
+                max="100"
+                value="100">
+
+        </div>
+
+    </footer>
+
+    <!-- Hidden Audio -->
+
+    <audio id="audio"></audio>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
